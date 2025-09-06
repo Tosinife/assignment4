@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nav</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <div>
+            <!--my logo-->
+            <img src="./image/IMG-20250811-WA0082.jpg" alt="logo">
+        </div>
+        <div class="a">
+            <a href="">Home</a>
+            <a href="">Service</a>
+            <a href="">About</a>
+            <a href="">Contact</a>
+        </div>
+
+        <div class="b">
+            <button class="b1">Chart</button>
+            <button class="b2">Login</button>
+        </div>
+    </header>
+
+    <div class="main">
+        <div class="up">
+            <p>How You Feel Matters.</p>
+            <span>Lets Make You Better</span>
+        </div>
+        <div class="down">
+            <form>
+                <!--<input type="text" placeholder="First name">
+                <input type="text" placeholder="Last name">
+                <input type="email" placeholder="Email address" name="" id="">
+                <input type="password" placeholder="password" name="" id="">
+                <input type="text" placeholder="Age">
+                <input type="text" placeholder="Weight">
+                <input type="email" placeholder="Phone number" name="" id="">
+                <input type="password" placeholder="Height" name="" id="">-->
+
+                <div class="label-container">
+                <label for="fname">first name</label>
+                <br>
+                <!--br tag is to apply break to the input created so that it can be below it not at the front-->
+                <input type="text" placeholder="your first name" id="fname" required>
+
+                <label for="lname" class="lastname">last name</label>
+                <br>
+                <input type="text" placeholder="your last name" id="lname" required>
+                </div>
+            
+                <br>
+                <div class="label-container">
+                <label for="email">Email</label>
+                <br>
+                <input type="email" placeholder="your email" id="email" required>
+                </div>
+
+                 <!--phone number-->
+                <br>
+                <div class="label-container">
+                <label for="pnum">phone number</label>
+                <br>
+                <input type="tel" placeholder="your phone number" id="pnum" required>
+                </div>
+
+                <!--password-->
+                <br>
+                <div class="label-container">
+                <label for="pass">Password</label>
+                <br>
+                <input type="password" placeholder="your password" id="pass" required>
+                </div>
+
+                <!--Gender-->
+                <div>
+                <br>
+                <label for="gender">Gender:</label>
+                <select name="gender" id="gender">
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="others">Others</option>
+                </select>
+            </div>
+            <br>
+             <div class="label-container">
+                <label for="Weight">Weight</label>
+                <br>
+                <input type="weight" placeholder="your weight" id="weight" required>
+            </div>
+            <br>
+             <div class="label-container">
+                <label for="Height">Height</label>
+                <br>
+                <input type="Height" placeholder="your Height" id="Height" required>
+            </div>
+            
+            <br>
+            <!--Adult verification-->
+            <label for="age"> 18 years and above</label>
+            <input type="checkbox" name="age" id="age" required>
+
+            <br>
+
+            <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
